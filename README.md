@@ -1,5 +1,5 @@
 # Predictive Threat Intelligence
-This is repository of the project <b>'Predictive Threat Intelligence'</b> developed as Final Year B.Tech Project under guidance of [Dr. Faruk Kazi](https://scholar.google.co.in/citations?user=oa7QCAgAAAAJ&hl=en) in [Center of Excellence -Complex & Nonlinear Dynamical Systems](https://www.vjti.ac.in/images/coe-cnds/project/index.html) at [VJTI](https://www.vjti.ac.in/)
+This is a repository of the project <b>'Predictive Threat Intelligence'</b> developed as Final Year B.Tech Project under guidance of [Dr. Faruk Kazi](https://scholar.google.co.in/citations?user=oa7QCAgAAAAJ&hl=en) in [Center of Excellence -Complex & Nonlinear Dynamical Systems](https://www.vjti.ac.in/images/coe-cnds/project/index.html) at [VJTI](https://www.vjti.ac.in/)
 
 The sypnosis of different stages of project, along with milestones, results and achievements are documented as listed [here](https://soham97.github.io/posts/2019/05/Predictive-Threat-Intelligence/)
 
